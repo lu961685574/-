@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/Bush2021/chrome_installer/releases>
 
 最后检测更新时间
-2026-11-29 19:49:53 (UTC-4)
+2026-11-30 03:13:56 (UTC-4)
 
 ## 目录
 * [win stable x86](https://github.com/Bush2021/chrome_installer?tab=readme-ov-file#win-stable-x86)
@@ -85,8 +85,8 @@
 **下载链接**：[https://dl.google.com/release2/chrome/mf3a3yqvyfns4wqxqzi5hwzpu4_160.0.8192.0/160.0.8192.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/mf3a3yqvyfns4wqxqzi5hwzpu4_160.0.8192.0/160.0.8192.0_chrome_installer_uncompressed.exe)  
 
 ## win canary arm64
-**最新版本**：160.0.8192.0  
-**文件大小**：488.08 MB  
-**校验值（Sha256）**：7d83d1d25fcde80e373cf5ea7f65e16205411e1b1f7f6e90d2b326159fc099c6  
-**下载链接**：[https://dl.google.com/release2/chrome/cd7lkzyu2pet7i7oont5ggc7em_160.0.8192.0/160.0.8192.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/cd7lkzyu2pet7i7oont5ggc7em_160.0.8192.0/160.0.8192.0_chrome_installer_uncompressed.exe)  
+**最新版本**：160.0.8192.1  
+**文件大小**：662.91 MB  
+**校验值（Sha256）**：3f4b71154acb521e1fb55460363111498ad7cc5defcb2abef382fa8722e3880e  
+**下载链接**：[https://dl.google.com/release2/chrome/ay7o4k56aqaxybhoxjndfrs6we_160.0.8192.1/160.0.8192.1_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/ay7o4k56aqaxybhoxjndfrs6we_160.0.8192.1/160.0.8192.1_chrome_installer_uncompressed.exe)  
 
