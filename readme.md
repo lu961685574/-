@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/Bush2021/chrome_installer/releases>
 
 最后检测更新时间
-2027-01-01 21:51:29 (UTC-4)
+2027-01-02 04:54:19 (UTC-4)
 
 ## 目录
 * [win stable x86](https://github.com/Bush2021/chrome_installer?tab=readme-ov-file#win-stable-x86)
@@ -79,14 +79,14 @@
 **下载链接**：[https://dl.google.com/release2/chrome/adaups35mdfom7w335gj4xwtfiyq_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/adaups35mdfom7w335gj4xwtfiyq_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x64
-**最新版本**：162.0.8253.0  
-**文件大小**：748.73 MB  
-**校验值（Sha256）**：bc5e130d3613137aa1647984e446cc3095fc6be505df5f161b2217535d554d22  
-**下载链接**：[https://dl.google.com/release2/chrome/aczynbmmojbbqtyko6ffbgxgboaa_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/aczynbmmojbbqtyko6ffbgxgboaa_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8254.0  
+**文件大小**：749.86 MB  
+**校验值（Sha256）**：22a9e3665ba73363dab8f4971c9b44a180e294135aec9178cfbacff6491fd599  
+**下载链接**：[https://dl.google.com/release2/chrome/acafeb53vgdclho5eqjepelk3bua_162.0.8254.0/162.0.8254.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/acafeb53vgdclho5eqjepelk3bua_162.0.8254.0/162.0.8254.0_chrome_installer_uncompressed.exe)  
 
 ## win canary arm64
-**最新版本**：162.0.8253.0  
-**文件大小**：694.43 MB  
-**校验值（Sha256）**：7929684837355ad1dd039417f322f229f12dd8fb4d0ff05dc9b3782758ea9f5e  
-**下载链接**：[https://dl.google.com/release2/chrome/acdu5przddzd4t4egcyhu5nfkxva_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/acdu5przddzd4t4egcyhu5nfkxva_162.0.8253.0/162.0.8253.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8254.0  
+**文件大小**：694.86 MB  
+**校验值（Sha256）**：e7dd129c6b6c95d436972785dbcee8a37c573fab1be2b65672ccabd9b9a37775  
+**下载链接**：[https://dl.google.com/release2/chrome/acc5gn4iaoygxkcaapl4sto3ekza_162.0.8254.0/162.0.8254.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/acc5gn4iaoygxkcaapl4sto3ekza_162.0.8254.0/162.0.8254.0_chrome_installer_uncompressed.exe)  
 
